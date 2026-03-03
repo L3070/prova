@@ -1,0 +1,23 @@
+commit 04250bd88c916c6af33fbae4b2e88c45f94a22e3
+Author: Longhi Leonardo <eqst4ee2@gmail.com>
+Date:   Tue Mar 3 18:04:35 2026 +0100
+
+    Remove relict.txt
+
+commit f16620b9fa8a993bfb412f2e2b7b1348dffa63a8
+Author: Longhi Leonardo <eqst4ee2@gmail.com>
+Date:   Tue Mar 3 18:03:20 2026 +0100
+
+    Update cats.txt
+
+commit 8e74505eaf834fd291c21860542cd7ec6dbcf244
+Author: Longhi Leonardo <eqst4ee2@gmail.com>
+Date:   Tue Mar 3 17:58:13 2026 +0100
+
+    Add relict.txt
+
+commit 68c42c14cbba95b03a265aac311bf08da6e0d52a
+Author: Longhi Leonardo <eqst4ee2@gmail.com>
+Date:   Tue Mar 3 17:43:54 2026 +0100
+
+    Add cats.txt
